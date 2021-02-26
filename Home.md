@@ -13,6 +13,8 @@ Encore already contains the genotypes on the backend, so you do not need to uplo
 
 Click "Upload Phenotype File" to upload a file for analysis.
 
+![](https://github.com/psnehal/encore/blob/master/images/encore-upload-file.png)
+
 Please ensure your phenotype file meets the following specifications:
 * CSV or tab-delimited plain text
 * Each row contains same number of fields
@@ -35,6 +37,8 @@ IMPORTANT: Sample ID MUST be `DeID ID` from DataDirect. MRNs or biobank IDs will
 Once your phenotype file has been successfully uploaded, you can start submitting GWAS analysis jobs. Once submitted, jobs will be scheduled on the Great Lakes computing cluster and run in the order they were received as compute resources become available. You can check the status of your job at any time under the "Jobs" tab in the "Status" column.
 
 To prepare and submit a GWAS job, click on "Build Model" on the pop-up that appears directly after uploading your phenotype file. Or, you can click on "Create a New Job from Existing Phenotypes" on the main page.
+
+![](https://github.com/psnehal/encore/blob/master/images/encore-build-model.png)
 
 `Genotypes`: By default, "MGI_Freeze3" is selected. This dataset is TOPMed-imputed and on build 38. Currently this is the only set of genotype data available for analysis. As we continue to add new freezes, you will find more options here.
 
