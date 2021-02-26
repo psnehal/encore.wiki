@@ -1,3 +1,8 @@
+# Jump to:
+[Preparing Your Phenotype File](#preparing-your-phenotype-file)
+
+[Running Your GWAS](#running-your-gwas)
+
 # Getting Started
 
 To get access to Encore, please contact Snehal Patil at snehal@umich.edu to be added to the whitelist. You will also need to log into the UM VPN while using Encore. 
