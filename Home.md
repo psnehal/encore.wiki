@@ -5,7 +5,7 @@
 
 # Getting Started
 
-To get access to Encore, please contact Snehal Patil at snehal@umich.edu to be added to the whitelist. You will also need to log into the UM VPN while using Encore. 
+To get access to Encore, please contact Snehal Patil at encore-mgi@umich.edu to be added to the whitelist. You will also need to log into the UM VPN while using Encore. 
 
 ## Preparing Your Phenotype File
 
