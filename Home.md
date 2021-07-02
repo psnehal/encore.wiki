@@ -61,7 +61,7 @@ To prepare and submit a GWAS job, click on "Build Model" on the pop-up that appe
 
 `Covariates`: Select any covariates that you wish to adjust for in your model, such as age, sex, etc.
 
-`Pop adjust`: Select genetic principal components to adjust for population stratification in your model. We recommend using at least 5, but modern GWAS analyses typically use up to 10 PCs. These PCs are calculated in relation to the entire cohort. If you wish to use a different set of PCs (e.g. computed only in Europeans or only in your analysis sample), you will need to upload them as part of your phenotype file and select them under the `Covariates` input field.
+`Pop adjust`: Select genetic principal components to adjust for population stratification in your model. We recommend using at least 5, but modern GWAS analyses typically use 10 PCs or more. These PCs are calculated in relation to the entire cohort. If you wish to use a different set of PCs (e.g. computed only in Europeans or only in your analysis sample), you will need to upload them as part of your phenotype file and select them under the `Covariates` input field.
 
 `Model`: Encore currently supports a simple Linear Wald test for quantitative traits (EPACTS) and mixed model analyses for both quantitative and binary traits (SAIGE). We recommend SAIGE as it adjusts for relatedness among samples as well as case-control imbalance for binary traits. If you have not removed related individuals from your dataset, please do not use the EPACTS implementation. Currently these are the only types of models available in Encore, but we will make more available in the future. If you are interested in running a test that is currently not supported, please contact us.
 
