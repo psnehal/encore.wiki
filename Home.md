@@ -5,7 +5,20 @@
 
 # Getting Started
 
-To get access to Encore, please contact Snehal Patil at encore-mgi@umich.edu to be added to the whitelist. You will also need to log into the UM VPN while using Encore. 
+To get access to Encore, please contact Anita Pandit at anitapan@umich.edu to be added to the whitelist. You will also need to log into the UM VPN while using Encore. 
+
+## What is Encore?
+
+Encore is a self-serve, web-based analysis tool for running genome-wide association studies (GWAS). Investigators are able to run GWAS in a point-and-click interface without needing to directly manipulate or "touch" the genetic data. Currently Encore is in its beta testing stage so please contact us with questions, bug reports, or suggestions for improvement. Here's how Encore works:
+
+1. Upload a phenotype file
+2. Create/build your GWAS model (currently use either saige-bin or saige-qt; do not use Linear Wald)
+3. Wait for your job to finish running on the computing cluster
+4. Download summary statistics, view interactive plots, or share output with other Encore users.
+
+Please note that the Linear Wald test and Locuszoom feature are currently unavailable.
+
+Encore works best when combined with some familiarity with model building, association analysis, and statistical genetics. Please contact us for any assistance! Encore also requires that you have defined and coded your phenotype to be analysis-ready.
 
 ## Preparing Your Phenotype File
 
