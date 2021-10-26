@@ -5,7 +5,7 @@
 
 # Getting Started
 
-To get access to Encore, please contact Anita Pandit at anitapan@umich.edu to be added to the whitelist. You will also need to log into the UM VPN while using Encore. 
+To get access to Encore, please contact Anita Pandit at anitapan@umich.edu to be added to the whitelist. You will also need to log into the UM VPN (UMVPN - All Traffic) while using Encore. 
 
 ## What is Encore?
 
