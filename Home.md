@@ -6,7 +6,7 @@
 # Getting Started
 
 To get access to Encore, please contact Brett Vanderwerff at 
-brettva@umich.edu to be added to the whitelist. You will also need to log into the UM VPN (UMVPN - All Traffic) while using Encore. 
+brettva@umich.edu or Snehal Patil snehal@umich.edu to be added to the whitelist. You will also need to log into the UM VPN (UMVPN - All Traffic) while using Encore. 
 
 ## What is Encore?
 
