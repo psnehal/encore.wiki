@@ -5,8 +5,7 @@
 
 # Getting Started
 
-To get access to Encore, please contact Brett Vanderwerff at 
-brettva@umich.edu or Snehal Patil snehal@umich.edu to be added to the whitelist. You will also need to log into the UM VPN (UMVPN - All Traffic or UMHS SSL) while using Encore. Encore is available at https://mgi-encore.arc-ts.umich.edu/. 
+To get access to Encore, please send an email to [PHDataHelp@umich.edu](mailto:PHDataHelp@umich.edu) and we will walk you through the process. Keep in mind that to access Encore you will need to log into the U-M VPN (“UMVPN - All Traffic” or “UMHS SSL”). Encore is available at https://mgi-encore.arc-ts.umich.edu/.
 
 ## What is Encore?
 
